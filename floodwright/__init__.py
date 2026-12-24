@@ -1,5 +1,5 @@
 """floodwright: flood maps (river, rain and both) for a US study area from public data, with LISFLOOD-FP."""
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 
 def __getattr__(name):                                  # import the API lazily (keeps `python -m floodwright` light)

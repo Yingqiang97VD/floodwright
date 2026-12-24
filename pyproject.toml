@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "floodwright"
-version = "1.0.0"
+version = "1.0.1"
 description = "Flood maps (river, rain and both) for a US study area from public data, with LISFLOOD-FP"
 readme = "README.md"
 requires-python = ">=3.10"

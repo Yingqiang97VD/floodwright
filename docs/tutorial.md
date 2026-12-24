@@ -77,7 +77,7 @@ conda activate floodwright
 ```
 
 ```bat
-pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.0/lisflood_fp-8.0.3.post3-py3-none-win_amd64.whl
+pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.1/lisflood_fp-8.0.3.post3-py3-none-win_amd64.whl
 ```
 
 ```bat

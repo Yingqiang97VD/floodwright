@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-12-24)
+
+First version archived on Zenodo, with a DOI. The code and the solver package are the same as in 1.0.0.
+
 ## 1.0.0 (2026-12-24)
 
 First version.

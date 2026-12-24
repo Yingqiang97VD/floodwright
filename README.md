@@ -26,7 +26,7 @@ the Miniforge (or Anaconda) Prompt, from its folder:
 ```
 conda env create -f environment.yml
 conda activate floodwright
-pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.0/lisflood_fp-8.0.3.post3-py3-none-win_amd64.whl
+pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.1/lisflood_fp-8.0.3.post3-py3-none-win_amd64.whl
 pip install -e .
 earthengine authenticate
 ```
