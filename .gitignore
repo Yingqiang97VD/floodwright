@@ -1,0 +1,24 @@
+# case output (downloads, model files, results): made by running a case
+output/
+examples/*/domain/
+examples/*/gauges/
+examples/*/raw/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# keys and logins never belong here
+.env
+credentials*
+
+# system
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/

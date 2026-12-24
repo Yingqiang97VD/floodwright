@@ -1,0 +1,35 @@
+{
+  "name": "nashville_2010",
+  "study_area": "nashville_basin.geojson",
+  "workdir": "output",
+  "scenario": {
+    "type": "event",
+    "start": "2010-04-25",
+    "end": "2010-05-11"
+  },
+  "resolution_m": 90,
+  "grid_buffer_m": 2000,
+  "gauge_search_buffer_m": 10000,
+  "ee_project": null,
+  "dem_fine_m": 10,
+  "river_min_area_km2": 25,
+  "bankfull_region": "Interior Low Plateaus",
+  "channel_depth_factor": 0.8,
+  "channel_manning_n": 0.05,
+  "pluvial": {
+    "infiltration_factor": 0.0
+  },
+  "plan": {
+    "kinds": [
+      "fluvial",
+      "pluvial",
+      "combined"
+    ],
+    "return_periods": [
+      10,
+      50,
+      100,
+      500
+    ]
+  }
+}

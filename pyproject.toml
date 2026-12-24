@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "floodwright"
+version = "1.0.0"
+description = "Flood maps (river, rain and both) for a US study area from public data, with LISFLOOD-FP"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Yingqiang Xu" }, { name = "Hiba Baroud" }]
+dependencies = [
+    "numpy", "pandas", "scipy", "matplotlib", "pillow",
+    "geopandas", "shapely", "pyproj", "rasterio", "netCDF4",
+    "dataretrieval>=1.5", "earthengine-api>=1.0",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6"]
+
+[project.urls]
+Homepage = "https://github.com/Yingqiang97VD/floodwright"
+
+[project.scripts]
+floodwright = "floodwright.__main__:main"
+floodwright-gui = "floodwright.gui:main"
+
+[tool.setuptools]
+packages = ["floodwright"]

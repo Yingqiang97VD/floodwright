@@ -1,0 +1,10 @@
+{
+  "name": "davidson_2010",
+  "study_area": "davidson_county.geojson",
+  "workdir": "output",
+  "scenario": {"type": "event", "start": "2010-04-25", "end": "2010-05-11"},
+  "ee_project": null,
+  "resolution_m": 90,
+  "bankfull_region": "Interior Low Plateaus",
+  "plan": {"kinds": ["fluvial"], "return_periods": [100]}
+}

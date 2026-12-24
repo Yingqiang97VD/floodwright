@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use Floodwright, please cite it together with LISFLOOD-FP (see references)."
+title: "Floodwright: flood maps from public data, powered by LISFLOOD-FP"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Yingqiang
+    affiliation: Vanderbilt University
+    orcid: "https://orcid.org/0000-0001-9331-0670"
+  - family-names: Baroud
+    given-names: Hiba
+    affiliation: Vanderbilt University
+    orcid: "https://orcid.org/0000-0003-3641-6449"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Yingqiang97VD/floodwright"
+keywords:
+  - flood mapping
+  - hydraulic modelling
+  - LISFLOOD-FP
+  - return period
+  - USGS
+references:
+  - type: article
+    title: "LISFLOOD-FP 8.0: the new discontinuous Galerkin shallow-water solver for multi-core CPUs and GPUs"
+    authors:
+      - {family-names: Shaw, given-names: James}
+      - {family-names: Kesserwani, given-names: Georges}
+      - {family-names: Neal, given-names: Jeffrey}
+      - {family-names: Bates, given-names: Paul}
+      - {family-names: Sharifian, given-names: Mohammad Kazem}
+    journal: "Geoscientific Model Development"
+    volume: 14
+    issue: 6
+    start: 3577
+    end: 3602
+    year: 2021
+    doi: 10.5194/gmd-14-3577-2021
+  - type: article
+    title: "A subgrid channel model for simulating river hydraulics and floodplain inundation over large and data sparse areas"
+    authors:
+      - {family-names: Neal, given-names: Jeffrey}
+      - {family-names: Schumann, given-names: Guy}
+      - {family-names: Bates, given-names: Paul}
+    journal: "Water Resources Research"
+    volume: 48
+    issue: 11
+    year: 2012
+    doi: 10.1029/2012WR012514
+  - type: article
+    title: "A simple inertial formulation of the shallow water equations for efficient two-dimensional flood inundation modelling"
+    authors:
+      - {family-names: Bates, given-names: Paul D.}
+      - {family-names: Horritt, given-names: Matthew S.}
+      - {family-names: Fewtrell, given-names: Timothy J.}
+    journal: "Journal of Hydrology"
+    volume: 387
+    start: 33
+    end: 45
+    year: 2010
+    doi: 10.1016/j.jhydrol.2010.03.027

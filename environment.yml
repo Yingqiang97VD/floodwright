@@ -1,0 +1,23 @@
+name: floodwright
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - gdal
+  - rasterio
+  - geopandas
+  - pyproj
+  - shapely
+  - netcdf4
+  - xarray
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - pillow
+  - pyside6
+  - earthengine-api
+  - dataretrieval>=1.5
+  - requests
