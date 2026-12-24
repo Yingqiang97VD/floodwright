@@ -26,7 +26,7 @@ the Miniforge (or Anaconda) Prompt, from its folder:
 ```
 conda env create -f environment.yml
 conda activate floodwright
-pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.0/lisflood_fp-8.0.3.post2-py3-none-win_amd64.whl
+pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.0/lisflood_fp-8.0.3.post3-py3-none-win_amd64.whl
 pip install -e .
 earthengine authenticate
 ```
@@ -105,8 +105,12 @@ Vanderbilt University.
 
 ## Licence
 
-Floodwright's own code is under the [MIT licence](LICENSE). LISFLOOD-FP is separate software by its own developers,
-under its own licence; Floodwright runs it as a separate program. Downloaded data keep the terms of their providers
-(MERIT Hydro: CC BY-NC 4.0 or ODbL 1.0).
+Floodwright's own code is under the [MIT licence](LICENSE).
 
-Floodwright is not affiliated with or endorsed by the LISFLOOD-FP developers.
+LISFLOOD-FP is separate software by its own developers; Floodwright runs it as a separate program. The solver package on
+the [Releases page](https://github.com/Yingqiang97VD/floodwright/releases) is a **modified** LISFLOOD-FP 8.0 (two bug
+fixes, no GPU solvers) under the GNU GPL v3, with its complete source code and a list of the changes beside it. It is not
+an official release: the original is at https://doi.org/10.5281/zenodo.4073011. Floodwright is not affiliated with or
+endorsed by the LISFLOOD-FP developers.
+
+Downloaded data keep the terms of their providers (MERIT Hydro: CC BY-NC 4.0 or ODbL 1.0).

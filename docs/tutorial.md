@@ -77,15 +77,17 @@ conda activate floodwright
 ```
 
 ```bat
-pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.0/lisflood_fp-8.0.3.post2-py3-none-win_amd64.whl
+pip install https://github.com/Yingqiang97VD/floodwright/releases/download/v1.0.0/lisflood_fp-8.0.3.post3-py3-none-win_amd64.whl
 ```
 
 ```bat
 pip install -e .
 ```
 
-The first installs LISFLOOD-FP 8.0.3 with its DLLs. Use **post2**: it has two fixes Floodwright needs
-(a crash with several inflow series, and rain infiltration that depended on the time step). Floodwright
+The first installs a modified LISFLOOD-FP 8.0 with two fixes Floodwright needs (a crash with several
+inflow series, and rain infiltration that depended on the time step). It is under the GNU GPL v3; its source
+code and the list of changes are on the [Releases page](https://github.com/Yingqiang97VD/floodwright/releases).
+LISFLOOD-FP 8.3 still has the infiltration problem, so do not swap it in for rain runs. Floodwright
 finds this solver by itself; `lisflood_exe` in a settings file is only needed for another build.
 
 The second installs Floodwright from this folder, with the commands `floodwright` and `floodwright-gui`. To update

@@ -247,7 +247,7 @@ The same model (grid, channels, outflows) with rain falling on every cell (`rain
 - **T-year combined map** = at each cell the larger depth of the T-year fluvial and pluvial maps; its
   GeoTIFF has a second band saying which is deeper. It is not a joint T-year probability.
 - **Solver fix.** LISFLOOD-FP 8.0's subgrid solver took the `infilfile` rate (m/s) as a depth per time step,
-  so the loss depended on the time step. The build used here (`8.0.3.post2`) multiplies it by the time step
+  so the loss depended on the time step. The build used here (`8.0.3.post3`) multiplies it by the time step
   (`lisflood2/sgm_fast.cpp`).
 - **Routing.** With subgrid channels, LISFLOOD-FP loses about 9% of the rain on the grid (its own volume
   error; tested on Nashville: 8.8% of the rain in 12 hours of the 100-year storm, 0.0% without subgrid channels).

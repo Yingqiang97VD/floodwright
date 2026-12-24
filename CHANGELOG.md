@@ -1,8 +1,8 @@
 # Changelog
 
-## 1.0.0 (not released yet)
+## 1.0.0 (2026-12-24)
 
-First public version.
+First version.
 
 - River (fluvial), rain (pluvial) and combined flood maps for a US area, for a historical event and any return period
 - `floodwright all case.json`: a whole case from its settings file with one command; every step also on its own
@@ -10,4 +10,5 @@ First public version.
 - Downloads: USGS gauges, 3DEP elevation, Annual NLCD land cover, MERIT Hydro rivers, NLDAS-2 rain
 - Flood frequency (log-Pearson III) and rain frequency (GEV), channel and infiltration calibration
 - Checks of every step against the USGS records
+- Solver: a modified LISFLOOD-FP 8.0 for Windows (`lisflood_fp` 8.0.3.post3), with its source, on the Releases page
 - Examples: Davidson County and Nashville, Tennessee, May 2010
