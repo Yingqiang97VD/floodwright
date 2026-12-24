@@ -1,5 +1,7 @@
 # Floodwright
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25616307.svg)](https://doi.org/10.5281/zenodo.25616307)
+
 **Flood maps from public data, powered by LISFLOOD-FP.**
 
 Give Floodwright an area of the United States, a past flood and the return periods you want. It downloads the river
@@ -84,8 +86,10 @@ have no storm drains. See the
 
 ## Citation
 
-Please cite Floodwright (**Cite this repository**, at the right of this page) together with LISFLOOD-FP:
+Please cite Floodwright together with LISFLOOD-FP:
 
+- Xu, Y., and Baroud, H. (2026). Floodwright: flood maps from public data, powered by LISFLOOD-FP. *Zenodo*.
+  https://doi.org/10.5281/zenodo.25616307
 - Shaw, J., Kesserwani, G., Neal, J., Bates, P., and Sharifian, M. K. (2021). LISFLOOD-FP 8.0: the new discontinuous
   Galerkin shallow-water solver for multi-core CPUs and GPUs. *Geoscientific Model Development*, 14, 3577-3602.
   https://doi.org/10.5194/gmd-14-3577-2021
@@ -95,6 +99,9 @@ Please cite Floodwright (**Cite this repository**, at the right of this page) to
 - Bates, P. D., Horritt, M. S., and Fewtrell, T. J. (2010). A simple inertial formulation of the shallow water equations
   for efficient two-dimensional flood inundation modelling. *Journal of Hydrology*, 387, 33-45.
   https://doi.org/10.1016/j.jhydrol.2010.03.027
+
+The Floodwright DOI above always leads to the newest version. For a study, also give the version you used, or cite that
+version's own DOI from the Zenodo page (version 1.0.1: https://doi.org/10.5281/zenodo.25616308).
 
 Please also credit the [data sources](docs/reference.md#data-sources) your maps use.
 
